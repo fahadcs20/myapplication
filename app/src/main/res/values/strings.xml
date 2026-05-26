@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Smart UI App</string>
+    <string name="student_name">FAHAD MD ABDULLAH AL</string>
+    <string name="student_id">ID: 2317184</string>
+    <string name="profile_button">Show Profile</string>
+    <string name="active_student">Active Student</string>
+    <string name="check_status">Check Status</string>
+    <string name="status_active">Status: Active</string>
+    <string name="status_inactive">Status: Inactive</string>
+    <string name="enter_name">Enter Name</string>
+    <string name="contact_no">Contact No</string>
+    <string name="result_activity_title">Result Activity</string>
+    <string name="subject_header">Subject</string>
+    <string name="marks_header">Marks</string>
+    <string name="math_subject">Math</string>
+    <string name="math_marks">85</string>
+    <string name="comp_subject">Computer</string>
+    <string name="comp_marks">95</string>
+
+    <!-- CV/Profile Section -->
+    <string name="cv_title">My Profile / CV</string>
+    <string name="label_name">Full Name</string>
+    <string name="label_email">Email</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_country">Select Country</string>
+    <string name="label_department">Select Department</string>
+    <string name="label_available">Available for Hire</string>
+    <string name="btn_save">Save Profile</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_share">Share CV</string>
+    <string name="hint_email">e.g., student@university.edu</string>
+
+    <!-- Spinner Options -->
+    <string-array name="countries_array">
+        <item>Pakistan</item>
+        <item>USA</item>
+        <item>UK</item>
+        <item>Canada</item>
+        <item>UAE</item>
+    </string-array>
+
+    <string-array name="departments_array">
+        <item>Computer Science</item>
+        <item>Software Engineering</item>
+        <item>Electrical Engineering</item>
+        <item>Business Administration</item>
+        <item>Psychology</item>
+    </string-array>
+
+    <!-- CV Sections -->
+    <string name="section_education">Education</string>
+    <string name="section_skills">Skills</string>
+    <string name="section_experience">Experience</string>
+    <string name="edu_detail">BS Software Engineering, 2022-2026\nUniversity of XYZ</string>
+    <string name="skills_detail">Java, Android, Kotlin, Firebase, Git</string>
+    <string name="exp_detail">Intern at ABC Corp (2024)\nMobile App Development</string>
+</resources>
